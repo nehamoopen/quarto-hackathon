@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "quarto website hackathon"
+  navbar:
+    background: yellow
+    right:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - figures.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+
