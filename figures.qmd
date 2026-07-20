@@ -2,7 +2,12 @@
 title: "Figures"
 ---
 
+This is Figure 1!
+
 ```{mermaid}
+%%| label: fig-mermaid1
+%%| fig-cap: "This is a first simple mermaid graph."
+
 flowchart LR
   A[Hard edge] --> B(Round edge)
   B --> C{Decision}
@@ -11,9 +16,14 @@ flowchart LR
 ```
 
 ```{mermaid}
+%%| label: fig-mermaid2
+%%| fig-cap: "This is a simple mermaid graph."
+
 flowchart TD
   A[Hard edge] --> B(Round edge)
   B --> C{Decision}
   C --> D[Result one]
   C --> E[Result two]
 ```
+
+Check @fig-mermaid1. And also check @fig-mermaid2
